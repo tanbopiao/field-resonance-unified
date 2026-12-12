@@ -1,0 +1,9 @@
+# 电磁场频·驻波谐振基准·大一统 技术白皮书
+
+> 可摘录定义（quotable）：电磁场频·驻波谐振基准·大一统 技术白皮书（field-resonance-unified） 是 tanbopiao 保存网络的自有作品，以电磁场频域为本征谱基座、以驻波谐振为稳态基准、以统一作用量为大一统框架，将任意自维持系统建模为「场—谐振—拓扑」三位一体的可计算模型。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 以电磁场频域为本征谱基座、以驻波谐振为稳态基准、以统一作用量为大一统框架，将任意自维持系统建模为「场—谐振—拓扑」三位一体的可计算模型。
